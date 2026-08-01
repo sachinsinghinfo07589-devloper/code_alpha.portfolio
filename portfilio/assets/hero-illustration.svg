@@ -1,0 +1,21 @@
+<svg width="760" height="620" viewBox="0 0 760 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="620" rx="44" fill="#08111F"/>
+  <circle cx="610" cy="160" r="110" fill="#22D3EE" fill-opacity="0.16"/>
+  <circle cx="200" cy="500" r="144" fill="#7C3AED" fill-opacity="0.18"/>
+  <rect x="160" y="122" width="440" height="340" rx="32" fill="#101D33" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="3"/>
+  <rect x="202" y="175" width="120" height="120" rx="24" fill="url(#panel)"/>
+  <rect x="348" y="175" width="194" height="18" rx="9" fill="#E2E8F0"/>
+  <rect x="348" y="210" width="160" height="16" rx="8" fill="#94A3B8"/>
+  <rect x="348" y="242" width="180" height="16" rx="8" fill="#94A3B8"/>
+  <rect x="202" y="320" width="340" height="96" rx="24" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.25"/>
+  <path d="M242 368H492" stroke="#22D3EE" stroke-width="10" stroke-linecap="round"/>
+  <path d="M242 392H434" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="238" cy="218" r="42" fill="#F8FAFC"/>
+  <path d="M238 186C220 186 206 200 206 218C206 236 220 250 238 250C256 250 270 236 270 218C270 200 256 186 238 186Z" fill="#F59E0B"/>
+  <defs>
+    <linearGradient id="panel" x1="202" y1="175" x2="322" y2="295" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+</svg>
